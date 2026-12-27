@@ -162,7 +162,7 @@ function hero() {
   const maxText = 660;
 
   const eyebrow = line(
-    [{ t: 'FULL-STACK DEV  •  AWS ARCHITECTURE  •  GENAI / LLM', f: F.mono, s: 17, fill: C.accent, tr: 2 }],
+    [{ t: 'AI ENGINEER  •  FULL-STACK DEV  •  AWS ARCHITECTURE', f: F.mono, s: 17, fill: C.accent, tr: 2 }],
     L, 96,
   );
   const hello = line([{ t: "Hello, I'm", f: F.sora, s: 24, fill: C.muted }], L, 152);
@@ -176,17 +176,17 @@ function hero() {
   const name2 = line([{ t: 'Barluado', f: F.soraBold, s: 94, fill: 'url(#nameGrad2)', tr: -1.5 }], L, 344);
   const sub1 = line(
     [
+      { t: 'AI Engineer', f: F.soraSemi, s: 21, fill: C.ink },
+      { t: ' & ', f: F.sora, s: 21, fill: C.muted },
       { t: 'Senior Full-Stack Engineer', f: F.soraSemi, s: 21, fill: C.ink },
-      { t: ' and ', f: F.sora, s: 21, fill: C.muted },
-      { t: 'AWS Certified', f: F.soraSemi, s: 21, fill: C.ink },
     ],
     L, 400,
   );
   const sub2 = line(
     [
-      { t: 'Solutions Architect', f: F.soraSemi, s: 21, fill: C.ink },
+      { t: 'AWS Certified Solutions Architect', f: F.soraSemi, s: 21, fill: C.ink },
       { t: ' building ', f: F.sora, s: 21, fill: C.muted },
-      { t: 'GenAI & LLM-powered', f: F.soraSemi, s: 21, fill: C.ink },
+      { t: 'GenAI', f: F.soraSemi, s: 21, fill: C.ink },
       { t: ' software.', f: F.sora, s: 21, fill: C.muted },
     ],
     L, 432,
@@ -211,16 +211,7 @@ function hero() {
     statSvg += line([{ t: small, f: F.mono, s: 13, fill: C.muted, tr: 1 }], x + 24, cardY + 70).svg;
   });
 
-  // availability pill
-  const pillText = line([{ t: 'Open to remote work', f: F.sora, s: 18, fill: '#e5e7eb' }], 0, 0);
-  const pw = pillText.width + 58, ph = 46, px = ax + 10, py = ay + 108;
-  const pill =
-    `<rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="23" fill="#0a0e13" stroke="rgba(255,255,255,0.14)"/>` +
-    `<circle cx="${px + 24}" cy="${py + ph / 2}" r="9" fill="${C.accent}" opacity="0.25"><animate attributeName="r" values="4;10;4" dur="2.4s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.45;0;0.45" dur="2.4s" repeatCount="indefinite"/></circle>` +
-    `<circle cx="${px + 24}" cy="${py + ph / 2}" r="5" fill="${C.accent}"/>` +
-    line([{ t: 'Open to remote work', f: F.sora, s: 18, fill: '#e5e7eb' }], px + 42, py + 29.5).svg;
-
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Kevin Jan Barluado, Senior Full-Stack Engineer and AWS Certified Solutions Architect">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Kevin Jan Barluado, AI Engineer, Senior Full-Stack Engineer and AWS Certified Solutions Architect">
 <defs>
   <clipPath id="card"><rect width="${W}" height="${H}" rx="24"/></clipPath>
   <clipPath id="face"><circle cx="${ax}" cy="${ay}" r="128"/></clipPath>
@@ -242,7 +233,6 @@ function hero() {
   </circle>
   <circle cx="${ax}" cy="${ay}" r="136" fill="${C.bg}" stroke="url(#ring)" stroke-width="3"/>
   <image href="data:image/webp;base64,${avatar}" x="${ax - 128}" y="${ay - 128}" width="256" height="256" clip-path="url(#face)" preserveAspectRatio="xMidYMid slice"/>
-  ${pill}
   ${eyebrow.svg}${hello.svg}${name1.svg}${name2.svg}${sub1.svg}${sub2.svg}
   ${statSvg}
 </g>

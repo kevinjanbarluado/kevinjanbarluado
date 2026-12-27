@@ -1,5 +1,5 @@
 <a href="https://kevin.barluado.com">
-  <img src="assets/hero.svg" width="100%" alt="Kevin Jan Barluado. Senior Full-Stack Engineer and AWS Certified Solutions Architect building GenAI and LLM-powered software. 12+ years, 50+ projects." />
+  <img src="assets/hero.svg" width="100%" alt="Kevin Jan Barluado. AI Engineer, Senior Full-Stack Engineer and AWS Certified Solutions Architect building GenAI and LLM-powered software. 12+ years, 50+ projects." />
 </a>
 
 <br />
