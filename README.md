@@ -26,6 +26,18 @@ I build complete web products, from backend APIs and databases to clean front en
 
 <br />
 
+### Projects
+
+| | What it does | Built with |
+|:--|:--|:--|
+| **[Rebas](https://rebas.co)** | Free salary, tax and savings calculators for Filipino employees and freelancers | Astro, TypeScript, AWS |
+| **[Spectra](https://github.com/kevinjanbarluado/ai-image-gallery)** · [demo](https://spectra-gallery.netlify.app/) | An image gallery you can search by colour or by what's in the picture | React, TypeScript, Google Gemini |
+| **[QR App](https://github.com/kevinjanbarluado/qr-app-firebase)** | Membership cards with QR codes, an admin scanner and analytics, with access limited by region | React, TypeScript, Firebase |
+| **[resume-sync](https://github.com/kevinjanbarluado/resume-sync)** | A Claude skill that finds what doesn't match between a resume and online profiles | Claude, Python |
+| **[TailDeck](https://github.com/kevinjanbarluado/taildeck)** | Sends and collects files between your own devices from the terminal, over Tailscale | Rust, Ratatui |
+
+<br />
+
 ### Experience
 
 | | Role | Company |
