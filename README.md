@@ -1,5 +1,5 @@
 <a href="https://kevin.barluado.com">
-  <img src="assets/hero.svg" width="100%" alt="Kevin Jan Barluado. Senior Full-Stack Engineer and AWS Certified Solutions Architect building GenAI and LLM-powered software. 12+ years, 50+ projects, open to remote work." />
+  <img src="assets/hero.svg" width="100%" alt="Kevin Jan Barluado. Senior Full-Stack Engineer and AWS Certified Solutions Architect building GenAI and LLM-powered software. 12+ years, 50+ projects." />
 </a>
 
 <br />
@@ -19,7 +19,7 @@ I build complete web products, from backend APIs and databases to clean front en
 
 - **Building [Rebas](https://rebas.co)**: free Philippine salary, tax, 13th-month, MP2 and savings calculators.
 - **Consulting** on full-stack builds, AWS cloud setups and GenAI integration for remote teams.
-- **Based in Davao City, PH (UTC+8)**, open to remote contract and full-time roles.
+- **Based in Davao City, PH (UTC+8)**.
 
 <br />
 
@@ -31,6 +31,7 @@ I build complete web products, from backend APIs and databases to clean front en
 
 | | Role | Company |
 |:--|:--|:--|
+| **2026 – now** | Senior Full-Stack Engineer | PURE Property Management |
 | **2025 – now** | Independent Consultant & Co-founder | [Rebas](https://rebas.co) · Remote |
 | **2024 – 2025** | Senior Software Engineer / Cloud Engineer | [Bizmates](https://www.bizmates.ph/) · Tokyo |
 | **2022 – 2024** | Full-Stack Developer | [CoDev](https://www.codev.com/) · Philippines |
