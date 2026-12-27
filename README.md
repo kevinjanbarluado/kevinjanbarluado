@@ -18,7 +18,6 @@ I build complete web products, from backend APIs and databases to clean front en
 **Right now**
 
 - **Building [Rebas](https://rebas.co)**: free Philippine salary, tax, 13th-month, MP2 and savings calculators.
-- **Consulting** on full-stack builds, AWS cloud setups and GenAI integration for remote teams.
 - **Based in Davao City, PH (UTC+8)**.
 
 <br />
@@ -31,8 +30,8 @@ I build complete web products, from backend APIs and databases to clean front en
 
 | | Role | Company |
 |:--|:--|:--|
-| **2026 – now** | Senior Software Engineer | PURE Property Management |
-| **2025 – now** | Independent Consultant & Co-founder | [Rebas](https://rebas.co) · Remote |
+| **2025 – now** | Senior Software Engineer | PURE Property Management |
+| **2025 – now** | Co-founder | [Rebas](https://rebas.co) · Remote |
 | **2024 – 2025** | Senior Software Engineer / Cloud Engineer | [Bizmates](https://www.bizmates.ph/) · Tokyo |
 | **2022 – 2024** | Full-Stack Developer | [CoDev](https://www.codev.com/) · Philippines |
 | **2020 – 2022** | Senior Software Engineer | [EliteInsure](https://eliteinsure.co.nz/) · Auckland |
