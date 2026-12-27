@@ -31,7 +31,7 @@ I build complete web products, from backend APIs and databases to clean front en
 | | Role | Company |
 |:--|:--|:--|
 | **2025 – now** | Senior Software Engineer | [PURE HomeRiver Property Management](https://purehomeriver.com/) |
-| **2025 – now** | Co-founder | [Rebas](https://rebas.co) · Remote |
+| **2025 – now** | Founder | [Rebas](https://rebas.co) · Remote |
 | **2024 – 2025** | Senior Software Engineer / Cloud Engineer | [Bizmates](https://www.bizmates.ph/) · Tokyo |
 | **2022 – 2024** | Senior / Lead Full Stack Developer | [CoDev](https://www.codev.com/) · Philippines |
 | **2020 – 2022** | Senior Software Engineer Team Lead | [EliteInsure](https://eliteinsure.co.nz/) · Auckland |
