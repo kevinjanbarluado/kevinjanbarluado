@@ -31,7 +31,7 @@ I build complete web products, from backend APIs and databases to clean front en
 
 | | Role | Company |
 |:--|:--|:--|
-| **2026 – now** | Senior Full-Stack Engineer | PURE Property Management |
+| **2026 – now** | Senior Software Engineer | PURE Property Management |
 | **2025 – now** | Independent Consultant & Co-founder | [Rebas](https://rebas.co) · Remote |
 | **2024 – 2025** | Senior Software Engineer / Cloud Engineer | [Bizmates](https://www.bizmates.ph/) · Tokyo |
 | **2022 – 2024** | Full-Stack Developer | [CoDev](https://www.codev.com/) · Philippines |
